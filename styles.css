@@ -810,3 +810,48 @@ ol {
     transform: none;
   }
 }
+/* Hero section: text left, existing photo right */
+.hero-inner {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-text {
+    grid-column: 1;
+}
+
+.hero-photo {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    width: 100%;
+    max-width: 420px;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero-text,
+    .hero-photo {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .hero-photo {
+        justify-self: center;
+        max-width: 320px;
+    }
+}
