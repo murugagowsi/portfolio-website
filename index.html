@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Gowsika G, aspiring frontend developer building responsive web interfaces with HTML, CSS and JavaScript.">
+  <title>Gowsika G | Frontend Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Apply saved theme before first paint to avoid a flash of the wrong colours -->
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#top" class="brand" aria-label="Gowsika G, back to top">GG</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle light and dark mode">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 1. HERO ============ -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 id="hero-title" class="hero-name">Gowsika G</h1>
+          <p class="hero-role">Aspiring Frontend Developer</p>
+          <p class="hero-intro">I build responsive, clean web interfaces and turn raw data into clear dashboards.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="assets/Gowsika_Resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+
+        <div class="hero-photo reveal">
+          <img src="assets/gowsika.jpg" width="500" height="500"
+               alt="Portrait of Gowsika G in a black blazer and white shirt, against a light grey background">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. ABOUT ============ -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title reveal">About</h2>
+        <div class="about-text reveal">
+          <p>I'm a Computer Science and Engineering student (graduating 2027) who enjoys building things that work well on any screen. I have hands-on experience with HTML5, CSS3 and JavaScript, from responsive page layouts to a luxury hotel landing page built from a Figma design.</p>
+          <p>I also work with data: I have built interactive dashboards in Power BI and Streamlit and have done data preprocessing and exploratory analysis during an internship. That mix helps me think about both how a page looks and what the data behind it means.</p>
+          <p>I'm looking for an entry-level frontend developer role where I can keep learning, ship clean code and work closely with a team.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. SKILLS (no percentage bars) ============ -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title reveal">Skills</h2>
+        <div class="skills-grid">
+          <article class="card reveal">
+            <h3>Frontend</h3>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Design</li>
+              <li>Figma</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Programming Languages</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Frameworks &amp; Tools</h3>
+            <ul class="tag-list">
+              <li>Django REST Framework</li>
+              <li>Postman</li>
+              <li>VS Code</li>
+              <li>Figma</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Data &amp; BI</h3>
+            <ul class="tag-list">
+              <li>Power BI</li>
+              <li>DAX</li>
+              <li>SQL</li>
+              <li>Excel</li>
+              <li>Pandas</li>
+              <li>Streamlit</li>
+              <li>Dashboard Development</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Soft Skills</h3>
+            <ul class="tag-list">
+              <li>Analytical Thinking</li>
+              <li>Attention to Detail</li>
+              <li>Problem Solving</li>
+              <li>Critical Thinking</li>
+              <li>Stakeholder Communication</li>
+              <li>Cross-Functional Collaboration</li>
+              <li>Time Management</li>
+              <li>Adaptability</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. PROJECTS ============ -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title reveal">Projects</h2>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="card project-card reveal">
+            <h3>Luxury Hotel Landing Page</h3>
+            <p>A responsive hotel landing page built from a Figma design, with smooth navigation and interactive elements that adapt across desktop and mobile screens.</p>
+            <p class="tech"><span class="tech-label">Tech:</span> HTML5, CSS3, JavaScript, Figma</p>
+            <div class="project-links">
+              <!-- PLACEHOLDER: add GitHub repo URL -->
+              <a href="#" class="link-placeholder" aria-label="GitHub link for Luxury Hotel Landing Page (placeholder, add URL)">GitHub: [add link]</a>
+              <!-- PLACEHOLDER: add live demo URL -->
+              <a href="#" class="link-placeholder" aria-label="Live demo for Luxury Hotel Landing Page (placeholder, add URL)">Live demo: [add link]</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal">
+            <h3>Sales Performance Dashboard</h3>
+            <p>A six-page interactive Power BI dashboard using DAX measures, KPI cards, charts and slicers to track sales across regions, products and customers.</p>
+            <p class="tech"><span class="tech-label">Tech:</span> Power BI, DAX</p>
+            <div class="project-links">
+              <!-- PLACEHOLDER: add GitHub repo URL (or remove if no repo) -->
+              <a href="#" class="link-placeholder" aria-label="GitHub link for Sales Performance Dashboard (placeholder, add URL)">GitHub: [add link]</a>
+              <!-- PLACEHOLDER: add live demo / published report URL -->
+              <a href="#" class="link-placeholder" aria-label="Live demo for Sales Performance Dashboard (placeholder, add URL)">Live demo: [add link]</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card reveal">
+            <h3>Sentiment Analysis Dashboard</h3>
+            <p>An interactive dashboard that cleans Amazon food review data with Pandas and classifies customer sentiment, with the results shown in interactive charts.</p>
+            <p class="tech"><span class="tech-label">Tech:</span> Python, Pandas, Streamlit</p>
+            <div class="project-links">
+              <!-- PLACEHOLDER: add GitHub repo URL -->
+              <a href="#" class="link-placeholder" aria-label="GitHub link for Sentiment Analysis Dashboard (placeholder, add URL)">GitHub: [add link]</a>
+              <!-- PLACEHOLDER: add live demo URL (e.g. Streamlit Community Cloud) -->
+              <a href="#" class="link-placeholder" aria-label="Live demo for Sentiment Analysis Dashboard (placeholder, add URL)">Live demo: [add link]</a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project-card reveal">
+            <h3>Cloud Kitchen Management System</h3>
+            <p>A backend REST API that manages orders, invoices, payments and menus across four modules. All endpoints were tested with Postman.</p>
+            <p class="tech"><span class="tech-label">Tech:</span> Python, Django REST Framework, Postman</p>
+            <div class="project-links">
+              <!-- PLACEHOLDER: add GitHub repo URL -->
+              <a href="#" class="link-placeholder" aria-label="GitHub link for Cloud Kitchen Management System (placeholder, add URL)">GitHub: [add link]</a>
+              <!-- PLACEHOLDER: add live demo URL, or delete this link if the API is not hosted -->
+              <a href="#" class="link-placeholder" aria-label="Live demo for Cloud Kitchen Management System (placeholder, add URL)">Live demo: [add link]</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. EXPERIENCE & INTERNSHIPS ============ -->
+    <section id="experience" class="section section-alt" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 id="experience-title" class="section-title reveal">Experience &amp; Internships</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">Jun 2026</span>
+              <span class="badge">Completed</span>
+            </div>
+            <h3>Data Analytics Intern <span class="org">| Appin Technology</span></h3>
+            <ul>
+              <li>Performed data preprocessing, feature engineering and Exploratory Data Analysis (EDA) on structured datasets.</li>
+              <li>Applied data analytics techniques to clean, transform and interpret datasets.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">Aug 2025 – Oct 2025</span>
+              <span class="badge">Completed</span>
+            </div>
+            <h3>Web Development Intern <span class="org">| Placemantra</span></h3>
+            <ul>
+              <li>Completed an AICTE-supported web development training program covering front-end fundamentals.</li>
+              <li>Built responsive web interfaces using HTML5, CSS3 and JavaScript.</li>
+            </ul>
+          </li>
+        </ol>
+        <!-- When you have an upcoming internship, copy an item above, change the badge to "Upcoming" and the dates. -->
+      </div>
+    </section>
+
+    <!-- ============ 6. EDUCATION & CERTIFICATIONS ============ -->
+    <section id="education" class="section" aria-labelledby="education-title">
+      <div class="container two-col">
+        <div class="reveal">
+          <h2 id="education-title" class="section-title">Education</h2>
+          <article class="card">
+            <h3>B.E., Computer Science and Engineering</h3>
+            <p class="meta">Vivekanandha College of Technology for Women (Anna University), Thiruchengode</p>
+            <p class="meta">2027 &middot; CGPA: 8.48 / 10</p>
+          </article>
+          <article class="card">
+            <h3>Higher Secondary School</h3>
+            <p class="meta">Government Girls Higher Secondary School, Krishnagiri</p>
+            <p class="meta">2023 &middot; Percentage: 8.5</p>
+          </article>
+        </div>
+
+        <div class="reveal">
+          <h2 class="section-title">Certifications</h2>
+          <ul class="cert-list">
+            <li><strong>Power BI Data Modeling Basics</strong> <span>OfficeMaster</span></li>
+            <li><strong>Data Analytics</strong> <span>Appin Technology</span></li>
+            <li><strong>Excel</strong> <span>Coursera</span></li>
+            <li><strong>Web Development</strong> <span>Placemantra</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. CONTACT ============ -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div class="reveal">
+          <h2 id="contact-title" class="section-title">Contact</h2>
+          <p>I'm open to entry-level frontend developer roles. Send me a message or reach out directly.</p>
+          <ul class="contact-links">
+            <li><span class="contact-label">Email</span> <a href="mailto:gowsika870@gmail.com">gowsika870@gmail.com</a></li>
+            <li><span class="contact-label">LinkedIn</span> <a href="https://linkedin.com/in/gowschintu" target="_blank" rel="noopener noreferrer">linkedin.com/in/gowschintu</a></li>
+            <li><span class="contact-label">GitHub</span> <a href="https://github.com/murugagowsi" target="_blank" rel="noopener noreferrer">github.com/murugagowsi</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact form uses mailto: (no backend needed). It opens the visitor's own email app with the message filled in. -->
+        <form class="card contact-form reveal" id="contact-form" action="mailto:gowsika870@gmail.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="Name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="Reply-to" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="Message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Gowsika G. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
